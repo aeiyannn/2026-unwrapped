@@ -321,3 +321,4 @@ canvas.confetti{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:n
 #stage.focus .actions,#stage.focus .note{opacity:0;pointer-events:none;transform:translateY(24px)}
 #gl{cursor:zoom-in}#stage.focus #gl{cursor:zoom-out}
 #stage .hint{position:relative;z-index:2;text-shadow:0 1px 8px #000,0 0 3px #000}
+.more2{flex-wrap:wrap;gap:6px 18px}.lnk{white-space:nowrap}
