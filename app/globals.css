@@ -305,3 +305,14 @@
 .lnk:hover{color:#d7ff4a}
 canvas.confetti{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:50}
 @media (prefers-reduced-motion:reduce){#stage .actions .btn,.more2{animation:none!important;opacity:1;transform:none}}
+
+#stage .actions .vid{display:inline-flex;align-items:center;justify-content:center;gap:10px}
+#stage .actions .vid>*{position:relative;z-index:1}
+.vid .liico{width:22px;height:22px;flex:0 0 auto;background:#fff;color:#0a66c2;border-radius:4px;padding:0}
+.vid .liico path{fill:#0a66c2}
+.vid .spin{display:none;width:18px;height:18px;border:3px solid #ffffff55;border-top-color:#fff;border-radius:50%;animation:spin .8s linear infinite;flex:0 0 auto}
+.vid.busy .spin{display:block}
+.vid.busy .liico{animation:bob 1s ease-in-out infinite}
+.vid.busy{cursor:progress}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{50%{transform:scale(.82)}}
