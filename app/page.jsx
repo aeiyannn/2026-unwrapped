@@ -147,6 +147,7 @@ export default function Page() {
           <button className="btn li" id="post" type="button">Post on LinkedIn</button>
           <button className="btn li" id="shareApp" type="button" hidden>Share to app…</button>
           <div className="more2">
+            <button className="lnk" id="vidDl" type="button">Download video</button>
             <button className="lnk" id="link" type="button">Copy link</button>
             <button className="lnk" id="battleBtn" type="button">Battle a friend</button>
             <button className="lnk" id="replay" type="button">Replay story</button>

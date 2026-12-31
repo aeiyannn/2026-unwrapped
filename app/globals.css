@@ -316,3 +316,8 @@ canvas.confetti{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:n
 .vid.busy{cursor:progress}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes bob{50%{transform:scale(.82)}}
+
+#stage .actions,#stage .hint,#stage .note{transition:opacity .45s ease,transform .45s ease}
+#stage.focus .actions,#stage.focus .note{opacity:0;pointer-events:none;transform:translateY(24px)}
+#gl{cursor:zoom-in}#stage.focus #gl{cursor:zoom-out}
+#stage .hint{position:relative;z-index:2;text-shadow:0 1px 8px #000,0 0 3px #000}
