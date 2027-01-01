@@ -41,7 +41,7 @@ export async function POST(request) {
     body: JSON.stringify({
       author: owner, commentary: caption, visibility: 'PUBLIC',
       distribution: { feedDistribution: 'MAIN_FEED', targetEntities: [], thirdPartyDistributionChannels: [] },
-      content: { media: { title: 'My AI Trading Card 2026', altText: caption, id: value.image } },
+      content: { media: { title: 'My 2026 Unwrapped card', altText: caption, id: value.image } },
       lifecycleState: 'PUBLISHED', isReshareDisabledByAuthor: false,
     }),
   });

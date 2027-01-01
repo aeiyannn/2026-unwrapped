@@ -1,9 +1,21 @@
 import './globals.css';
 
 export const metadata = {
-  title: 'AI Trading Card 2026 – your year in code',
+  metadataBase: new URL('https://2026unwrapped.vercel.app'),
+  title: '2026 Unwrapped – your year in code',
   description:
     'Turn your 2026 GitHub activity into a holographic collectible trading card. Open the pack, tilt the foil, battle a friend.',
+  alternates: {
+    canonical: '/',
+  },
+  openGraph: {
+    title: '2026 Unwrapped – your year in code',
+    description:
+      'Turn your 2026 GitHub activity into a holographic collectible trading card. Open the pack, tilt the foil, battle a friend.',
+    url: 'https://2026unwrapped.vercel.app/',
+    siteName: '2026 Unwrapped',
+    type: 'website',
+  },
 };
 
 export const viewport = {

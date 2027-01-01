@@ -13,7 +13,7 @@ export default function Page() {
     <>
       <main id="home" className="wrap">
         <header className="nav">
-          <div className="lockup"><span className="lg" aria-hidden="true">✦</span>AI Trading Card</div>
+          <div className="lockup"><span className="lg" aria-hidden="true">✦</span>2026 Unwrapped</div>
           <nav className="navr" aria-label="Site">
             <a href="#how">How it works</a><a href="#rules">Scoring</a><a href="#creator">Creator</a>
             <button className="pill musicBtn" type="button" aria-pressed="false"><span className="eq" aria-hidden="true"><i></i><i></i><i></i></span><span className="mt">Music off</span></button>
@@ -119,7 +119,7 @@ export default function Page() {
         </section>
 
         <footer className="foot">
-          <span>© 2026 AI Trading Card</span>
+          <span>© 2026 Unwrapped</span>
           <span id="madeCount"></span>
           <span>Data: GitHub public API · LinkedIn never scraped</span>
         </footer>
@@ -159,7 +159,7 @@ export default function Page() {
         <canvas id="sgl" aria-hidden="true"></canvas>
         <div id="wipe" aria-hidden="true"></div>
         <div className="bars" id="bars" aria-hidden="true"></div>
-        <div className="sbar"><span>AI TRADING CARD 2026</span>
+        <div className="sbar"><span>2026 UNWRAPPED</span>
           <div className="tb">
             <button className="pill musicBtn" type="button" aria-pressed="false"><span className="eq" aria-hidden="true"><i></i><i></i><i></i></span><span className="mt">Music off</span></button>
             <button className="pill" id="sskip" type="button">Skip story</button>
@@ -171,7 +171,12 @@ export default function Page() {
 
       <section id="battle" hidden aria-label="Battle">
         <div className="wrap">
-          <div className="brand"><div className="logo" aria-hidden="true"></div><h1>Battle</h1></div>
+          <div className="brand"><div className="logo" aria-hidden="true"></div><div><p className="battle-kicker">2026 UNWRAPPED</p><h1>Battle</h1></div></div>
+          <div className="battle-intro">
+            <p className="battle-label">HEAD-TO-HEAD SHOWDOWN</p>
+            <h2>Who shipped harder?</h2>
+            <p>Bring a friend’s GitHub stats into the arena and let the cards decide.</p>
+          </div>
           <form id="bform" noValidate>
             <label htmlFor="fgh">Friend's GitHub username</label>
             <input id="fgh" autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck="false" required />
@@ -186,6 +191,7 @@ export default function Page() {
             <div id="bmsg" role="alert" aria-live="assertive"></div>
           </form>
           <div id="bresult" hidden>
+            <div className="battle-round"><span id="battleMatchup">PLAYER MATCHUP</span><span>2026 EDITION</span></div>
             <div className="vs" id="vs"></div>
             <div className="panel"><table className="tbl" id="tbl"></table><div className="verdict" id="verdict"></div><div className="fine" id="vnote" style={{textAlign:'center'}}></div></div>
           </div>
